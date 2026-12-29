@@ -1,0 +1,35 @@
+body{
+    margin:0;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-family:Arial;
+
+    background:#222;
+    color:white;
+}
+
+.container{
+    text-align:center;
+}
+
+input{
+    padding:10px;
+    width:250px;
+}
+
+button{
+    padding:10px 15px;
+}
+
+li{
+    margin-top:15px;
+    text-align:left;
+}
+.completed{
+    text-decoration: line-through;
+    color : gray;
+}
